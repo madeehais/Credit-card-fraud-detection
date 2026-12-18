@@ -20,13 +20,6 @@ Fraud is rare. In this dataset only **492 out of 284,807** transactions (0.17%) 
 6. **Tested once** on data the model had never seen.
 
 ## Results
-
-| Model | CV PR-AUC |
-|---|---|
-| Decision Tree | 0.54 |
-| Hist Gradient Boosting | 0.75 |
-| **Random Forest** | **0.85** (after tuning) |
-
 On the test set, the final model got:
 
 - **Precision 0.96**: when it says "fraud", it's right 96% of the time
